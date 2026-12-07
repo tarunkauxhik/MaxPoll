@@ -5,7 +5,7 @@ import { C, OG, shell, row, col } from "./og/shared";
  * The preview for **maxpoll's own link**, and the fallback for every route that
  * does not build its own (Spaces list, profiles, /privacy, /terms).
  *
- * There was none. Pasting `viratkohli.tech` into a group produced a bare blue
+ * There was none. Pasting `maxpoll.vercel.app` into a group produced a bare blue
  * link with no image, which for a product whose entire growth model is a link
  * travelling between WhatsApp groups is the cheapest thing on the list to fix.
  *
