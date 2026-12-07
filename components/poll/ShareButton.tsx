@@ -10,7 +10,7 @@ import { useState } from "react";
  * component invents nothing beyond what it is passed.
  *
  * **The URL keeps its `https://`, and that is load-bearing.** It used to be
- * stripped because `viratkohli.tech/p/x` reads better in a group chat than the
+ * stripped because `maxpoll.vercel.app/p/x` reads better in a group chat than the
  * same thing with a scheme bolted on. It reads better and it does not unfurl:
  * WhatsApp, iMessage and Slack all resolve a bare host to plain text, so the
  * OG card never renders and the link loses the leaderboard preview that is the
